@@ -40,7 +40,7 @@ with col2:
             📝 ÔN TẬP TRẮC NGHIỆM & TỰ LUẬN – TIN HỌC 8
         </h1>
         <h6 style='text-align: center; color: gray; font-weight: 700; margin-top: -10px;'> 
-            KIẾN THỨC TRỌNG TÂM
+            KIẾN THỨC TRỌNG TÂM CUỐI HK 1
         </h6>
         """,
         unsafe_allow_html=True
