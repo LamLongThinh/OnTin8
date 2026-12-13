@@ -1,442 +1,442 @@
 [
   {
-    "question": "Thông tin từ các trang blog cá nhân thường có độ tin cậy thấp hơn trang tin của các bộ ngành vì lý do nào?",
+    "question": "Ô D4 chứa công thức =B4+C4. Nếu sao chép công thức này sang ô E4 (sang phải 1 cột), tại sao công thức tại E4 trở thành =C4+D4?",
     "options": [
-      "Blog cá nhân không thể truy cập qua Internet.",
-      "Blog chỉ hoạt động được trên điện thoại di động.",
-      "Trang blog không thể chứa tài liệu dạng văn bản.",
-      "Ai cũng có thể tạo blog và đăng tải nội dung mang tính chủ quan, chưa qua kiểm chứng chuyên môn."
+      "Vì tên hàng bị tăng thêm 1 đơn vị.",
+      "Vì địa chỉ tuyệt đối tự động cập nhật.",
+      "Vì B4 và C4 là địa chỉ tương đối nên khi dịch sang phải 1 cột, tên cột tương ứng dịch sang phải thành C và D.",
+      "Vì phần mềm bảng tính ngẫu nhiên đổi tên cột khi sao chép."
     ],
-    "answer": "Ai cũng có thể tạo blog và đăng tải nội dung mang tính chủ quan, chưa qua kiểm chứng chuyên môn.",
+    "answer": "Vì B4 và C4 là địa chỉ tương đối nên khi dịch sang phải 1 cột, tên cột tương ứng dịch sang phải thành C và D.",
     "image_base64": null
   },
   {
-    "question": "Khi muốn tìm kiếm thông tin số phục vụ giải quyết một nhiệm vụ học tập, công cụ nào sau đây là hiệu quả nhất?",
+    "question": "Ô C1 chứa công thức =A1+B1. Khi sao chép công thức từ C1 xuống ô C5 (dịch xuống 4 hàng), sự thay đổi địa chỉ tương đối diễn ra như thế nào?",
     "options": [
-      "Máy tìm kiếm trực tuyến (Google, Bing...) sử dụng từ khóa phù hợp.",
-      "Phần mềm soạn thảo văn bản Word.",
-      "Phần mềm máy tính bỏ túi Calculator.",
-      "Ứng dụng xem phim offline."
+      "Cả tên cột và số hàng đều giữ nguyên như ban đầu (=A1+B1).",
+      "Tên cột đổi thành C và D, số hàng giữ nguyên là 1.",
+      "Số hàng giảm đi 4 đơn vị.",
+      "Địa chỉ tương đối tự động tăng số hàng thêm 4 đơn vị, công thức tại C5 trở thành =A5+B5."
     ],
-    "answer": "Máy tìm kiếm trực tuyến (Google, Bing...) sử dụng từ khóa phù hợp.",
+    "answer": "Địa chỉ tương đối tự động tăng số hàng thêm 4 đơn vị, công thức tại C5 trở thành =A5+B5.",
     "image_base64": null
   },
   {
-    "question": "Bảng ghi chép kết quả tìm kiếm tài liệu cần lưu lại địa chỉ trang web (URL) và thời gian truy cập nhằm mục đích gì?",
+    "question": "Tình huống thực tế nào sau đây phù hợp để sử dụng chức năng của phần mềm bảng tính điện tử?",
     "options": [
-      "Tăng dung lượng đĩa cứng của máy tính.",
-      "Làm căn cứ đánh giá độ tin cậy, tính thời sự và lập danh mục tài liệu tham khảo.",
-      "Để trang web tự động gửi quảng cáo về máy.",
-      "Bắt buộc phải có mới mở được tệp trình chiếu."
+      "Tính tổng điểm, điểm trung bình môn và xếp loại học lực cho danh sách học sinh của lớp.",
+      "Soạn thảo một bức thư tay trang trọng.",
+      "Vẽ tranh phong cảnh nghệ thuật bằng cọ vẽ.",
+      "Thu âm giọng nói để làm podcast."
     ],
-    "answer": "Làm căn cứ đánh giá độ tin cậy, tính thời sự và lập danh mục tài liệu tham khảo.",
+    "answer": "Tính tổng điểm, điểm trung bình môn và xếp loại học lực cho danh sách học sinh của lớp.",
     "image_base64": null
   },
   {
-    "question": "Trong xử lý và biên tập nội dung bài trình chiếu, việc giới hạn \"mỗi trang nội dung không quá 6 mục, mỗi mục không quá 2 dòng\" giúp đem lại lợi ích gì?",
+    "question": "Khi quản lí chi tiêu cá nhân hằng tháng, phần mềm bảng tính giúp ích gì trong tình huống thực tế?",
     "options": [
-      "Giúp bài trình chiếu ngắn nhất có thể.",
-      "Giúp người xem dễ theo dõi, tiếp thu trọng tâm thông tin, tránh quá tải chữ trên trang slide.",
-      "Tự động sửa lỗi chính tả trong văn bản.",
-      "Đảm bảo bài trình chiếu không bị nhiễm virus."
+      "Không thể tính toán khi có sự thay đổi số tiền chi tiêu.",
+      "Ghi chép các khoản thu chi, tính tổng chi tiêu, số dư và tự động cập nhật kết quả khi sửa dữ liệu.",
+      "Chỉ lưu được hình ảnh hóa đơn mà không tính được số học.",
+      "Tự động gửi tin nhắn nhắc nhở cho bạn bè."
     ],
-    "answer": "Giúp người xem dễ theo dõi, tiếp thu trọng tâm thông tin, tránh quá tải chữ trên trang slide.",
+    "answer": "Ghi chép các khoản thu chi, tính tổng chi tiêu, số dư và tự động cập nhật kết quả khi sửa dữ liệu.",
     "image_base64": null
   },
   {
-    "question": "Hành động nào sau đây là biểu hiện thiếu văn hóa khi sử dụng công nghệ kĩ thuật số?",
+    "question": "Tình huống nào sau đây cần sử dụng chức năng sắp xếp hoặc lọc dữ liệu trên bảng tính?",
     "options": [
-      "Phát trực tiếp hoặc chia sẻ video bạo lực học đường lên mạng.",
-      "Gửi bài thơ do mình sáng tác cho bạn bè.",
-      "Chia sẻ kinh nghiệm học tập trên trang cá nhân.",
-      "Trao đổi bài tập với bạn qua mạng Internet."
+      "Chèn thêm hiệu ứng chuyển trang cho bài trình chiếu.",
+      "Cắt ghép đoạn video ngắn.",
+      "Lọc ra danh sách học sinh đạt điểm giỏi hoặc sắp xếp bảng điểm theo thứ tự tăng dần/giảm dần.",
+      "Chỉnh sửa độ sáng, độ tương phản của bức ảnh."
     ],
-    "answer": "Phát trực tiếp hoặc chia sẻ video bạo lực học đường lên mạng.",
+    "answer": "Lọc ra danh sách học sinh đạt điểm giỏi hoặc sắp xếp bảng điểm theo thứ tự tăng dần/giảm dần.",
     "image_base64": null
   },
   {
-    "question": "Khi chọn phương tiện để chia sẻ sản phẩm số (bài trình chiếu) cho các bạn trong nhóm, tiêu chí quan trọng nhất cần xem xét là gì?",
+    "question": "Khi muốn trực quan hóa số liệu (ví dụ: lượng mưa các tháng trong năm hoặc tỉ lệ học sinh các khối) để dễ so sánh, ta dùng chức năng nào của bảng tính?",
     "options": [
-      "Chọn phương tiện có chi phí đắt nhất.",
-      "Chỉ chia sẻ bằng cách chép vào đĩa CD.",
-      "Chọn ứng dụng có nhiều trò chơi đi kèm.",
-      "Đảm bảo quyền riêng tư, bảo mật thông tin và tôn trọng quyền của người khác."
+      "Chức năng kiểm tra chính tả văn bản.",
+      "Chức năng tạo slide thuyết trình.",
+      "Chức năng nén tệp tin.",
+      "Chức năng tạo biểu đồ."
     ],
-    "answer": "Đảm bảo quyền riêng tư, bảo mật thông tin và tôn trọng quyền của người khác.",
+    "answer": "Chức năng tạo biểu đồ.",
     "image_base64": null
   },
   {
-    "question": "Hành vi nào sau đây là vi phạm pháp luật khi sử dụng công nghệ kỹ thuật số?",
+    "question": "Với bảng thống kê doanh thu bán hàng theo từng ngày trong tháng, phần mềm bảng tính hỗ trợ giải quyết tình huống nào sau đây?",
     "options": [
-      "Tự quay video bài thảo luận nhóm của mình.",
-      "Đăng bài viết do mình tự sáng tác lên mạng xã hội.",
-      "Mua bài hát có bản quyền trên cửa hàng trực tuyến để nghe.",
-      "Tải và cài đặt phần mềm bẻ khóa để không phải trả phí bản quyền."
+      "Tính tổng doanh thu tháng, tìm ngày có doanh thu cao nhất/thấp nhất và vẽ biểu đồ biến động doanh thu.",
+      "Biên tập lời thoại cho phim hoạt hình.",
+      "Thiết kế bìa sách mỹ thuật.",
+      "Ghi âm cuộc phỏng vấn."
     ],
-    "answer": "Tải và cài đặt phần mềm bẻ khóa để không phải trả phí bản quyền.",
+    "answer": "Tính tổng doanh thu tháng, tìm ngày có doanh thu cao nhất/thấp nhất và vẽ biểu đồ biến động doanh thu.",
     "image_base64": null
   },
   {
-    "question": "Việc lén ghi âm cuộc trò chuyện cá nhân của người khác rồi đăng lên mạng khi chưa được sự đồng ý của họ vi phạm điều gì?",
+    "question": "Trong quản lí thư viện trường học, chức năng bảng tính thường được dùng trong trường hợp nào?",
     "options": [
-      "Vi phạm quyền riêng tư cá nhân và pháp luật/đạo đức.",
-      "Vi phạm tiêu chuẩn phần cứng thiết bị.",
-      "Vi phạm tốc độ đường truyền Internet.",
-      "Không vi phạm quy định nào."
+      "Tạo hiệu ứng âm thanh nền cho trò chơi.",
+      "Lập danh sách đầu sách, số lượng tồn kho, theo dõi mượn trả và thống kê theo thể loại.",
+      "Chỉnh sửa khung hình video.",
+      "Soạn thảo hợp đồng văn bản dài nhiều trang."
     ],
-    "answer": "Vi phạm quyền riêng tư cá nhân và pháp luật/đạo đức.",
+    "answer": "Lập danh sách đầu sách, số lượng tồn kho, theo dõi mượn trả và thống kê theo thể loại.",
     "image_base64": null
   },
   {
-    "question": "Biểu hiện nào sau đây thể hiện hành vi thiếu văn hóa khi giao tiếp trên môi trường số?",
+    "question": "Khi giáo viên chủ nhiệm theo dõi chuyên cần của học sinh cả năm học, bảng tính giúp thực hiện công việc nào sau đây?",
     "options": [
-      "Sử dụng từ ngữ lịch sự khi bình luận.",
-      "Tôn trọng ý kiến khác biệt của bạn bè.",
-      "Sử dụng ngôn ngữ thiếu tôn trọng hoặc xúc phạm danh dự người khác trên mạng xã hội.",
-      "Trích dẫn rõ nguồn tác giả khi tham khảo bài viết."
+      "Quay phim tiết học trên lớp.",
+      "Tạo bộ lọc khuôn mặt khi chụp ảnh.",
+      "Tổng hợp số buổi nghỉ có phép, không phép của từng học sinh một cách nhanh chóng, chính xác.",
+      "Chuyển đổi định dạng tệp âm thanh."
     ],
-    "answer": "Sử dụng ngôn ngữ thiếu tôn trọng hoặc xúc phạm danh dự người khác trên mạng xã hội.",
+    "answer": "Tổng hợp số buổi nghỉ có phép, không phép của từng học sinh một cách nhanh chóng, chính xác.",
     "image_base64": null
   },
   {
-    "question": "Hành động sao chép nguyên văn một đoạn văn trên mạng rồi dán vào bài tập của mình mà không trích dẫn nguồn, ghi tên mình là tác giả được gọi là gì?",
+    "question": "Tình huống nào sau đây thể hiện chức năng tính toán tự động của bảng tính điện tử?",
     "options": [
-      "Kỹ năng tìm kiếm thông tin giỏi.",
-      "Chia sẻ tri thức cộng đồng.",
-      "Hành vi đạo văn (vi phạm bản quyền và đạo đức).",
-      "Bảo vệ dữ liệu cá nhân."
+      "Gõ thủ công kết quả tính nhẩm vào từng ô mà không dùng công thức.",
+      "Xóa toàn bộ dữ liệu để tạo trang trắng.",
+      "Đổi tên trang tính mà không có phép tính nào.",
+      "Sử dụng công thức/hàm để tự động tính lại kết quả khi giá trị trong các ô tham chiếu thay đổi."
     ],
-    "answer": "Hành vi đạo văn (vi phạm bản quyền và đạo đức).",
+    "answer": "Sử dụng công thức/hàm để tự động tính lại kết quả khi giá trị trong các ô tham chiếu thay đổi.",
     "image_base64": null
   },
   {
-    "question": "Biển báo cấm quay phim, chụp ảnh tại một số cơ quan, bảo tàng hay rạp chiếu phim nhằm mục đích gì?",
+    "question": "Khi cần so sánh điểm kiểm tra giữa các tổ trong lớp một cách trực quan, thao tác nào trên bảng tính là phù hợp?",
     "options": [
-      "Tránh làm hỏng máy ảnh.",
-      "Bảo vệ an ninh, bí mật nhà nước hoặc bảo vệ bản quyền tác phẩm.",
-      "Tiết kiệm điện năng.",
-      "Ngăn cản người dân tiếp cận thông tin."
+      "Lập bảng điểm trung bình từng tổ và tạo biểu đồ cột để so sánh.",
+      "Chèn thêm chân trang cho tài liệu văn bản.",
+      "Tạo danh sách phát nhạc.",
+      "Cắt xén một bức ảnh chân dung."
     ],
-    "answer": "Bảo vệ an ninh, bí mật nhà nước hoặc bảo vệ bản quyền tác phẩm.",
+    "answer": "Lập bảng điểm trung bình từng tổ và tạo biểu đồ cột để so sánh.",
     "image_base64": null
   },
   {
-    "question": "Hầu hết các thông tin, tác phẩm âm nhạc, video hay phần mềm trên Internet có đặc điểm gì về mặt pháp lý?",
+    "question": "Sự khác nhau cơ bản giữa địa chỉ tương đối và địa chỉ tuyệt đối của một ô tính là gì?",
     "options": [
-      "Hoàn toàn miễn phí và ai cũng có quyền sở hữu.",
-      "Đều có bản quyền và được pháp luật bảo hộ.",
-      "Tự động mất bản quyền sau 24 giờ.",
-      "Không ai quản lý."
+      "Địa chỉ tương đối luôn có dấu $, còn địa chỉ tuyệt đối không bao giờ có dấu $.",
+      "Địa chỉ tương đối sẽ tự động điều chỉnh theo vị trí đích khi sao chép công thức, còn địa chỉ tuyệt đối được cố định (có dấu $ trước tên cột và tên hàng) nên không đổi khi sao chép.",
+      "Địa chỉ tuyệt đối chỉ dùng cho phép cộng, còn địa chỉ tương đối chỉ dùng cho phép nhân.",
+      "Hai loại địa chỉ này hoàn toàn giống nhau về cách hoạt động khi sao chép công thức."
     ],
-    "answer": "Đều có bản quyền và được pháp luật bảo hộ.",
+    "answer": "Địa chỉ tương đối sẽ tự động điều chỉnh theo vị trí đích khi sao chép công thức, còn địa chỉ tuyệt đối được cố định (có dấu $ trước tên cột và tên hàng) nên không đổi khi sao chép.",
     "image_base64": null
   },
   {
-    "question": "Khi tạo một video clip học tập để đăng lên trang web của trường, em cần xử lý thế nào đối với đoạn nhạc nền lấy từ Internet để đảm bảo đúng pháp luật và đạo đức?",
+    "question": "Kí hiệu nào sau đây biểu diễn đúng địa chỉ tuyệt đối của ô ở cột B, hàng 5?",
     "options": [
-      "Tự ý lấy bài hát nổi tiếng bất kỳ mà không cần xin phép.",
-      "Sử dụng nhạc miễn phí bản quyền (Royalty-free) hoặc xin phép tác giả và ghi rõ nguồn trích dẫn nhạc nền.",
-      "Tắt tiếng toàn bộ video.",
-      "Cắt một đoạn ngắn rồi nhận là do mình tự sáng tác."
+      "B5",
+      "$B5",
+      "$B$5",
+      "B$5"
     ],
-    "answer": "Sử dụng nhạc miễn phí bản quyền (Royalty-free) hoặc xin phép tác giả và ghi rõ nguồn trích dẫn nhạc nền.",
+    "answer": "$B$5",
     "image_base64": null
   },
   {
-    "question": "Nhận định nào sau đây thể hiện tính trung thực khi tạo sản phẩm số (Vlog, Poster, bài viết)?",
+    "question": "Nhận định nào sau đây giải thích đúng về địa chỉ tương đối và địa chỉ tuyệt đối trong bảng tính?",
     "options": [
-      "Cố tình cắt ghép hình ảnh sai sự thật để thu hút nhiều lượt xem (view).",
-      "Sử dụng thông tin chính xác, không lan truyền tin giả, tự xây dựng nội dung hoặc trích dẫn rõ ràng nguồn tài liệu tham khảo.",
-      "Sử dụng thông tin cá nhân của người khác để làm tăng độ giật gân.",
-      "Copy bài của bạn rồi đổi tên tiêu đề."
+      "Địa chỉ tuyệt đối luôn thay đổi cả tên cột và số hàng khi sao chép công thức sang ô khác.",
+      "Địa chỉ tương đối không thể sử dụng trong các công thức tính toán.",
+      "Địa chỉ tuyệt đối chỉ cố định tên cột và luôn đổi số hàng khi sao chép.",
+      "Địa chỉ tương đối thay đổi theo độ lệch vị trí khi sao chép công thức, còn địa chỉ tuyệt đối giữ nguyên cả cột và hàng (như $C$2)."
     ],
-    "answer": "Sử dụng thông tin chính xác, không lan truyền tin giả, tự xây dựng nội dung hoặc trích dẫn rõ ràng nguồn tài liệu tham khảo.",
+    "answer": "Địa chỉ tương đối thay đổi theo độ lệch vị trí khi sao chép công thức, còn địa chỉ tuyệt đối giữ nguyên cả cột và hàng (như $C$2).",
     "image_base64": null
   },
   {
-    "question": "Mạch tích hợp (IC - Integrated Circuit) là linh kiện điện tử chính cấu tạo nên thế hệ máy tính điện tử nào?",
+    "question": "Vì sao trong một số bài toán bảng tính người ta cần dùng địa chỉ tuyệt đối thay vì địa chỉ tương đối?",
     "options": [
-      "Thế hệ thứ nhất (1945 – 1955).",
-      "Thế hệ thứ hai (1955 – 1965).",
-      "Thế hệ thứ ba (1965 – 1974).",
-      "Thế hệ thứ tư (1974 – 1990)."
+      "Vì cần tham chiếu cố định đến một ô chứa giá trị chung (như tỉ lệ phần trăm) khi sao chép công thức cho nhiều dòng/cột.",
+      "Vì phần mềm bảng tính không cho phép sao chép công thức chứa địa chỉ tương đối.",
+      "Vì địa chỉ tuyệt đối giúp tự động tăng giá trị thêm 1 sau mỗi lần sao chép.",
+      "Vì địa chỉ tuyệt đối chỉ dùng được cho các ô trống."
     ],
-    "answer": "Thế hệ thứ ba (1965 – 1974).",
+    "answer": "Vì cần tham chiếu cố định đến một ô chứa giá trị chung (như tỉ lệ phần trăm) khi sao chép công thức cho nhiều dòng/cột.",
     "image_base64": null
   },
   {
-    "question": "Máy tính điện tử thuộc thế hệ thứ ba nào sau đây đã được đưa vào sử dụng tại Việt Nam vào năm 1967?",
+    "question": "Giả sử ô C2 chứa công thức =A2*B2. Khi sao chép công thức từ ô C2 sang ô C3, công thức tại C3 sẽ là gì?",
     "options": [
-      "ENIAC.",
-      "MINSK 22.",
-      "IBM System/360.",
-      "Apple II."
+      "=A2*B2",
+      "=A3*B3",
+      "=A1*B1",
+      "=$A$2*$B$2"
     ],
-    "answer": "IBM System/360.",
+    "answer": "=A3*B3",
     "image_base64": null
   },
   {
-    "question": "Bộ nhớ chính bằng bóng bán dẫn (transistor) là đặc điểm của thế hệ máy tính nào?",
+    "question": "Nhờ sự phát triển của máy tính và mạng truyền thông, hình thức mua sắm và thanh toán hiện nay đã thay đổi như thế nào so với trước đây?",
     "options": [
-      "Thứ nhất.",
-      "Thứ tư",
-      "Thứ ba.",
-      "Thứ hai"
+      "Người mua bắt buộc phải dùng tiền mặt và đến trực tiếp cửa hàng để giao dịch.",
+      "Hình thành thương mại điện tử và thanh toán không dùng tiền mặt nhanh chóng, thuận tiện mọi lúc, mọi nơi.",
+      "Chỉ có thể thực hiện giao dịch vào giờ hành chính tại trụ sở ngân hàng.",
+      "Mọi hóa đơn đều phải ghi chép thủ công bằng sổ tay giấy."
     ],
-    "answer": "Thứ hai",
+    "answer": "Hình thành thương mại điện tử và thanh toán không dùng tiền mặt nhanh chóng, thuận tiện mọi lúc, mọi nơi.",
     "image_base64": null
   },
   {
-    "question": "Chuột máy tính và máy quét bắt đầu được sử dụng trong các hệ thống máy tính thuộc thế hệ nào?",
+    "question": "Để bảo đảm sản phẩm số do bản thân tạo ra không vi phạm bản quyền, cách làm nào sau đây là đúng đắn nhất?",
     "options": [
-      "Thứ nhất.",
-      "Thứ tư.",
-      "Thứ ba.",
-      "Thứ hai"
+      "Tự sáng tạo nội dung hoặc sử dụng tài nguyên có giấy phép chia sẻ miễn phí (như Creative Commons) và trích dẫn đầy đủ.",
+      "Tải nhạc thương mại về lồng ghép vào video và tắt phần ghi nguồn để tránh bị phát hiện.",
+      "Dùng phần mềm bẻ khóa (crack) để thiết kế ấn phẩm rồi đăng bán trực tuyến.",
+      "Sao chép toàn bộ bài viết của tác giả khác và chỉ thay đổi tiêu đề."
     ],
-    "answer": "Thứ tư.",
+    "answer": "Tự sáng tạo nội dung hoặc sử dụng tài nguyên có giấy phép chia sẻ miễn phí (như Creative Commons) và trích dẫn đầy đủ.",
     "image_base64": null
   },
   {
-    "question": "Năm 1833, nhà toán học Charles Babbage đã thiết kế cỗ máy tính nào được coi là tiền thân của máy tính hiện đại?",
+    "question": "Tình huống nào sau đây trong đời sống cần sử dụng phần mềm bảng tính điện tử?",
     "options": [
-      "Bàn tính hạt gỗ.",
-      "Máy tính Pascaline.",
-      "Máy tính điện – cơ Harvard Mark I.",
-      "Dự án máy tính đa năng."
+      "Theo dõi lượng điện, nước tiêu thụ hằng tháng của gia đình và tính tiền phải trả.",
+      "Viết một bài thơ bốn chữ tặng mẹ nhân ngày 8/3.",
+      "Chỉnh sửa màu da cho bức ảnh chân dung.",
+      "Thu âm bài hát tập thể của lớp."
     ],
-    "answer": "Dự án máy tính đa năng.",
+    "answer": "Theo dõi lượng điện, nước tiêu thụ hằng tháng của gia đình và tính tiền phải trả.",
     "image_base64": null
   },
   {
-    "question": "Nhà toán học John Von Neumann đã trình bày sơ đồ kiến trúc máy tính hiện đại gồm những bộ phận cơ bản nào?",
+    "question": "Khi ban tổ chức hội khỏe Phù Đổng của trường cần tổng hợp thành tích chạy cự li 100m của các vận động viên, phần mềm bảng tính giúp thực hiện công việc nào?",
     "options": [
-      "Bàn phím, chuột, màn hình và máy in.",
-      "Đèn điện tử chân không, rơ le điện và thẻ đục lỗ.",
-      "Bộ xử lý, bộ nhớ, các cổng kết nối thiết bị vào – ra và đường truyền.",
-      "Mạch tích hợp VLSI và bộ vi xử lý nguyên khối."
+      "Thiết kế huy chương bằng công nghệ in 3D.",
+      "Nhập thời gian chạy của từng vận động viên, tự động xếp hạng từ nhanh nhất đến chậm nhất.",
+      "Quay chậm pha về đích của vận động viên.",
+      "Phát thanh thông báo kết quả qua loa trường."
     ],
-    "answer": "Bộ xử lý, bộ nhớ, các cổng kết nối thiết bị vào – ra và đường truyền.",
+    "answer": "Nhập thời gian chạy của từng vận động viên, tự động xếp hạng từ nhanh nhất đến chậm nhất.",
     "image_base64": null
   },
   {
-    "question": "Sự phát triển của công nghệ máy tính qua các thế hệ thể hiện qua xu hướng chung nào sau đây?",
+    "question": "Trong công tác quản lí kho hàng của một siêu thị mini, chức năng nào của bảng tính giúp nhân viên nhanh chóng tìm ra các mặt hàng sắp hết hạn sử dụng?",
     "options": [
-      "Kích thước ngày càng lớn hơn và tiêu thụ nhiều điện năng hơn.",
-      "Chỉ thực hiện được các phép tính cộng, trừ đơn giản.",
-      "Tốc độ tính toán chậm đi nhưng giá thành đắt hơn.",
-      "Kích thước ngày càng nhỏ gọn, tốc độ xử lý nhanh hơn, dung lượng lưu trữ lớn hơn."
+      "Chức năng kiểm tra lỗi chính tả tiếng Việt.",
+      "Chức năng tạo hiệu ứng hoạt hình cho chữ.",
+      "Chức năng lọc dữ liệu theo điều kiện ngày hết hạn.",
+      "Chức năng gộp nhiều tệp âm thanh thành một bản nhạc."
     ],
-    "answer": "Kích thước ngày càng nhỏ gọn, tốc độ xử lý nhanh hơn, dung lượng lưu trữ lớn hơn.",
+    "answer": "Chức năng lọc dữ liệu theo điều kiện ngày hết hạn.",
     "image_base64": null
   },
   {
-    "question": "Ý tưởng cơ giới hóa việc tính toán bằng hệ thống bánh răng cơ học bắt đầu từ phát minh nào?",
+    "question": "Để theo dõi sự biến động tỉ lệ học sinh xếp loại Tốt, Khá, Đạt qua từng học kì của khối 8 một cách sinh động, ta nên sử dụng chức năng nào của bảng tính?",
     "options": [
-      "Máy tính Pascaline của Blaise Pascal năm 1642.",
-      "Bàn tính của người cổ đại.",
-      "Máy tính Harvard Mark I năm 1943.",
-      "Máy tính ENIAC năm 1945."
+      "Chức năng chèn ngắt trang văn bản.",
+      "Chức năng ghi âm lời thuyết minh.",
+      "Chức năng nén kích thước tệp tin.",
+      "Chức năng tạo biểu đồ trực quan từ bảng số liệu."
     ],
-    "answer": "Máy tính Pascaline của Blaise Pascal năm 1642.",
+    "answer": "Chức năng tạo biểu đồ trực quan từ bảng số liệu.",
     "image_base64": null
   },
   {
-    "question": "Ví dụ nào sau đây thể hiện ứng dụng của máy tính giúp thay đổi sâu sắc lĩnh vực Y tế?",
+    "question": "Khi câu lạc bộ Tin học tổ chức quyên góp sách cũ ủng hộ vùng khó khăn, phần mềm bảng tính hỗ trợ hiệu quả nhất ở công việc nào?",
     "options": [
-      "Thiết bị đeo thông minh theo dõi chỉ số sức khỏe thường xuyên và tự động cảnh báo khi có bất thường.",
-      "Mạng xã hội giúp mọi người trò chuyện trực tuyến.",
-      "Xe ô tô tự lái di chuyển trên đường.",
-      "Camera an ninh công cộng ghi hình giao thông."
+      "Vẽ tranh cổ động cho phong trào quyên góp.",
+      "Dựng phim phóng sự về chuyến đi thiện nguyện.",
+      "Soạn thảo thư cảm ơn gửi nhà tài trợ.",
+      "Lập danh sách người ủng hộ, thống kê số lượng từng loại sách và tính tổng số sách quyên góp được."
     ],
-    "answer": "Thiết bị đeo thông minh theo dõi chỉ số sức khỏe thường xuyên và tự động cảnh báo khi có bất thường.",
+    "answer": "Lập danh sách người ủng hộ, thống kê số lượng từng loại sách và tính tổng số sách quyên góp được.",
     "image_base64": null
   },
   {
-    "question": "Việc sử dụng hệ thống camera thông minh ghi nhận vi phạm giao thông tại các ngã tư thể hiện ứng dụng của máy tính trong lĩnh vực nào?",
+    "question": "Tình huống nào sau đây thể hiện thế mạnh của phần mềm bảng tính so với việc tính toán bằng máy tính bỏ túi thông thường?",
     "options": [
-      "Lĩnh vực An toàn xã hội.",
-      "Lĩnh vực Giáo dục.",
-      "Lĩnh vực Nông nghiệp.",
-      "Lĩnh vực Giải trí."
+      "Chỉ thực hiện được một phép cộng hai số đơn giản.",
+      "Không thể lưu trữ lại dữ liệu sau khi tắt máy.",
+      "Khi sửa một giá trị đầu vào trong bảng dữ liệu lớn, toàn bộ các kết quả liên quan tự động cập nhật ngay lập tức.",
+      "Chỉ dùng để gõ văn bản hành chính không có số liệu."
     ],
-    "answer": "Lĩnh vực An toàn xã hội.",
+    "answer": "Khi sửa một giá trị đầu vào trong bảng dữ liệu lớn, toàn bộ các kết quả liên quan tự động cập nhật ngay lập tức.",
     "image_base64": null
   },
   {
-    "question": "Đặc điểm nào sau đây KHÔNG PHẢI là đặc điểm của thông tin trong môi trường số?",
+    "question": "Trong một bảng danh sách gồm 500 khách hàng, nếu muốn hiển thị danh sách theo thứ tự tên khách hàng từ A đến Z, ta sử dụng chức năng nào của bảng tính?",
     "options": [
-      "Dễ dàng sao chép, nhân bản và chia sẻ.",
-      "Khó bị xóa bỏ hoàn toàn.",
-      "Tuyệt đối không thể bị chỉnh sửa hoặc thay đổi bởi người khác.",
-      "Được lưu trữ với dung lượng rất lớn bởi nhiều cá nhân, tổ chức."
+      "Chức năng định dạng đường viền trang in.",
+      "Chức năng sắp xếp dữ liệu.",
+      "Chức năng tạo hiệu ứng chuyển trang chiếu.",
+      "Chức năng cắt xén hình ảnh."
     ],
-    "answer": "Tuyệt đối không thể bị chỉnh sửa hoặc thay đổi bởi người khác.",
+    "answer": "Chức năng sắp xếp dữ liệu.",
     "image_base64": null
   },
   {
-    "question": "Quyền tác giả đối với thông tin số được điều chỉnh bởi yếu tố nào?",
+    "question": "Khi lập bảng dự trù kinh phí mua dụng cụ học tập cho năm học mới, phần mềm bảng tính giúp em thực hiện việc gì?",
     "options": [
-      "Pháp luật bảo hộ.",
-      "Tự do cá nhân không cần quy định.",
-      "Quyết định của người truy cập.",
-      "Tiêu chuẩn của thiết bị phần cứng."
+      "Liệt kê tên dụng cụ, số lượng, đơn giá, tính thành tiền từng món và tổng số tiền cần chuẩn bị.",
+      "Tự động đặt mua hàng trực tuyến trên sàn thương mại điện tử.",
+      "Vẽ minh họa hình dáng từng chiếc bút, quyển vở.",
+      "Tạo nhạc chuông báo thức cho điện thoại."
     ],
-    "answer": "Pháp luật bảo hộ.",
+    "answer": "Liệt kê tên dụng cụ, số lượng, đơn giá, tính thành tiền từng món và tổng số tiền cần chuẩn bị.",
     "image_base64": null
   },
   {
-    "question": "Khi thực hiện Nhiệm vụ tìm kiếm thông tin về chủ đề \"Năng lượng tái tạo\", việc chọn lọc thông tin từ trang web có đuôi tên miền \".gov.vn\" mang lại lợi ích gì?",
+    "question": "Giáo viên thể dục muốn thống kê chiều cao trung bình, chiều cao lớn nhất và thấp nhất của học sinh lớp 8A. Tình huống này nên dùng chức năng nào của bảng tính?",
     "options": [
-      "Tìm được nhiều hình ảnh hoạt họa bắt mắt.",
-      "Không cần trích dẫn nguồn khi đưa vào bài báo cáo.",
-      "Giúp tải tài liệu nhanh hơn các trang web khác.",
-      "Thu được thông tin chính thống, đáng tin cậy từ cơ quan quản lý nhà nước."
+      "Chức năng trộn thư (Mail Merge).",
+      "Sử dụng các hàm tính toán thống kê (AVERAGE, MAX, MIN) trên cột dữ liệu chiều cao.",
+      "Chức năng tạo hiệu ứng chuyển động cho đối tượng đồ họa.",
+      "Chức năng chuyển đổi văn bản thành giọng nói."
     ],
-    "answer": "Thu được thông tin chính thống, đáng tin cậy từ cơ quan quản lý nhà nước.",
+    "answer": "Sử dụng các hàm tính toán thống kê (AVERAGE, MAX, MIN) trên cột dữ liệu chiều cao.",
     "image_base64": null
   },
   {
-    "question": "Để bài trình chiếu về chủ đề học tập có cấu trúc mạch lạc và thuyết phục, học sinh nên sắp xếp thông tin tìm được theo thứ tự logic nào?",
+    "question": "Khi muốn so sánh tỉ lệ phần trăm các khoản chi tiêu (ăn uống, học tập, đi lại, giải trí) trong tổng ngân sách gia đình, chức năng nào của bảng tính là phù hợp nhất?",
     "options": [
-      "Dàn ý -> Nội dung chi tiết các mục -> Kết luận -> Tài liệu tham khảo.",
-      "Tài liệu tham khảo -> Kết luận -> Dàn ý -> Nội dung.",
-      "Hình ảnh -> Kết luận -> Dàn ý.",
-      "Trình bày ngẫu nhiên không cần dàn ý."
+      "Tạo biểu đồ hình quạt tròn từ bảng số liệu chi tiêu.",
+      "Chèn mục lục tự động cho tài liệu văn bản.",
+      "Chỉnh sửa độ phân giải video.",
+      "Thiết kế mẫu danh thiếp cá nhân."
     ],
-    "answer": "Dàn ý -> Nội dung chi tiết các mục -> Kết luận -> Tài liệu tham khảo.",
+    "answer": "Tạo biểu đồ hình quạt tròn từ bảng số liệu chi tiêu.",
     "image_base64": null
   },
   {
-    "question": "Linh kiện điện tử chính được sử dụng trong thế hệ máy tính điện tử thứ nhất (1945 – 1955) là gì?",
+    "question": "Khi gia đình muốn thống kê tiền điện hằng tháng của từng hộ (hoặc từng tháng trong năm) và vẽ biểu đồ để so sánh mức tiêu thụ cao – thấp giữa các tháng, người dùng nên sử dụng phần mềm bảng tính trong tình huống nào sau đây?",
     "options": [
-      "Bóng bán dẫn (transistor).",
-      "Đèn điện tử chân không.",
-      "Mạch tích hợp (IC).",
-      "Mạch tích hợp cỡ rất lớn (VLSI)."
+      "Soạn thảo đơn xin nghỉ học cho học sinh.",
+      "Quay phim lại buổi sinh hoạt dưới cờ của trường.",
+      "Chỉnh sửa độ sáng cho ảnh chụp phong cảnh.",
+      "Lập bảng theo dõi chỉ số/tiền điện, tính tổng tiền và tạo biểu đồ so sánh giữa các tháng."
     ],
-    "answer": "Đèn điện tử chân không.",
+    "answer": "Lập bảng theo dõi chỉ số/tiền điện, tính tổng tiền và tạo biểu đồ so sánh giữa các tháng.",
     "image_base64": null
   },
   {
-    "question": "Chiếc máy tính điện tử thế hệ thứ hai mang tên MINSK 22 (sản xuất tại Belarus) được đưa vào sử dụng ở Việt Nam vào năm nào?",
+    "question": "Trong một danh sách gồm hàng trăm học sinh của trường, khi cán bộ phụ trách cần hiển thị nhanh danh sách theo thứ tự điểm trung bình từ cao xuống thấp hoặc chỉ hiện các học sinh đạt danh hiệu Học sinh Giỏi, thao tác nào trên bảng tính đáp ứng tình huống thực tế này?",
     "options": [
-      "Năm 1945.",
-      "Năm 1967.",
-      "Năm 1968.",
-      "Năm 1975."
+      "Chèn thêm hiệu ứng chuyển động cho trang trình chiếu.",
+      "Tạo tệp âm thanh thuyết minh cho bài giảng.",
+      "Sử dụng chức năng sắp xếp và lọc dữ liệu trên bảng tính.",
+      "Cắt ghép các đoạn video ngắn thành một clip hoàn chỉnh."
     ],
-    "answer": "Năm 1968.",
+    "answer": "Sử dụng chức năng sắp xếp và lọc dữ liệu trên bảng tính.",
     "image_base64": null
   },
   {
-    "question": "Bộ vi xử lý (CPU) nguyên khối chứa hàng chục nghìn đến hàng triệu linh kiện bán dẫn bắt đầu xuất hiện ở thế hệ máy tính nào?",
+    "question": "Điểm khác biệt cơ bản nhất về hình thức và tính chất giữa địa chỉ tương đối và địa chỉ tuyệt đối là gì?",
     "options": [
-      "Thế hệ thứ hai.",
-      "Thế hệ thứ ba.",
-      "Thế hệ thứ tư.",
-      "Thế hệ thứ năm."
+      "Địa chỉ tương đối có dấu # ở đầu, còn địa chỉ tuyệt đối có dấu @ ở đầu.",
+      "Địa chỉ tương đối không có dấu $ và tự động thay đổi khi sao chép công thức; địa chỉ tuyệt đối có dấu $ trước cả tên cột và tên hàng nên luôn cố định khi sao chép.",
+      "Địa chỉ tuyệt đối chỉ dùng được ở cột A, còn địa chỉ tương đối dùng cho mọi cột khác.",
+      "Địa chỉ tương đối và địa chỉ tuyệt đối đều không thay đổi khi sao chép công thức sang vị trí mới."
     ],
-    "answer": "Thế hệ thứ tư.",
+    "answer": "Địa chỉ tương đối không có dấu $ và tự động thay đổi khi sao chép công thức; địa chỉ tuyệt đối có dấu $ trước cả tên cột và tên hàng nên luôn cố định khi sao chép.",
     "image_base64": null
   },
   {
-    "question": "Đặc điểm nổi bật nhất của máy tính điện tử thế hệ thứ năm (1990 – nay) là gì?",
+    "question": "Trong các kí hiệu địa chỉ ô tính sau đây, đâu là địa chỉ tuyệt đối của ô ở cột F, hàng 12?",
     "options": [
-      "Sử dụng bộ nhớ trống từ và thẻ đục lỗ.",
-      "Kích thước khổng lồ chiếm cả căn phòng.",
-      "Phát triển mạnh mẽ Trí tuệ nhân tạo (AI) giúp máy tính có khả năng cảm nhận, suy luận, tương tác.",
-      "Hoạt động hoàn toàn bằng hệ thống cơ khí bánh răng."
+      "F12",
+      "$F12",
+      "$F$12",
+      "F$12"
     ],
-    "answer": "Phát triển mạnh mẽ Trí tuệ nhân tạo (AI) giúp máy tính có khả năng cảm nhận, suy luận, tương tác.",
+    "answer": "$F$12",
     "image_base64": null
   },
   {
-    "question": "Chiếc máy tính cơ khí Pascaline do Blaise Pascal sáng chế năm 1642 hoạt động dựa trên nguyên lý nào?",
+    "question": "Ô D2 có công thức =$A$1*C2. Khi sao chép công thức từ ô D2 xuống ô D5, vì sao thành phần $A$1 không thay đổi còn C2 lại đổi thành C5?",
     "options": [
-      "Hệ thống rơ le điện tử.",
-      "Hệ thống bánh răng cơ khí.",
-      "Đèn điện tử chân không.",
-      "Công nghệ mạch tích hợp IC."
+      "Vì $A$1 là địa chỉ tuyệt đối được cố định cả cột lẫn hàng, còn C2 là địa chỉ tương đối nên tự tăng thêm 3 hàng khi dịch xuống 3 hàng.",
+      "Vì ô A1 nằm ở góc trên cùng bên trái nên mặc định không bao giờ thay đổi.",
+      "Vì phần mềm bảng tính chỉ cho phép thay đổi tối đa một địa chỉ trong mỗi công thức.",
+      "Vì C2 chứa số lớn hơn nên được ưu tiên cập nhật."
     ],
-    "answer": "Hệ thống bánh răng cơ khí.",
+    "answer": "Vì $A$1 là địa chỉ tuyệt đối được cố định cả cột lẫn hàng, còn C2 là địa chỉ tương đối nên tự tăng thêm 3 hàng khi dịch xuống 3 hàng.",
     "image_base64": null
   },
   {
-    "question": "Nhà toán học John Von Neumann đã đóng góp nguyên lý hoạt động nền tảng nào cho máy tính hiện đại vào năm 1945?",
+    "question": "Tại ô E3 có công thức =C3-D3. Khi sao chép công thức từ ô E3 sang ô E6, công thức tại ô E6 sẽ là gì?",
     "options": [
-      "Phát minh ra bàn tính số học.",
-      "Khái niệm chương trình được lưu trữ.",
-      "Sáng chế ra bóng bán dẫn.",
-      "Tạo ra máy dệt đục lỗ tự động."
+      "=C3-D3",
+      "=C4-D4",
+      "=$C$3-$D$3",
+      "=C6-D6"
     ],
-    "answer": "Khái niệm chương trình được lưu trữ.",
+    "answer": "=C6-D6",
     "image_base64": null
   },
   {
-    "question": "Từ \"chữ số\" (digit) trong tiếng Anh bắt nguồn từ \"digitus\" trong tiếng Latin có nghĩa là gì?",
+    "question": "Ô B5 chứa công thức =B2+B3. Nếu sao chép công thức từ ô B5 sang ô D5 (dịch sang phải 2 cột), sự thay đổi địa chỉ tương đối trong công thức diễn ra như thế nào?",
     "options": [
-      "Bánh răng.",
-      "Thước tính.",
-      "Ngón tay.",
-      "Bàn tính."
+      "Tên cột giữ nguyên là B, số hàng tăng thêm 2 thành =B4+B5.",
+      "Công thức giữ nguyên hoàn toàn là =B2+B3.",
+      "Cả tên cột và số hàng đều tăng thêm 2 đơn vị thành =D4+D5.",
+      "Số hàng giữ nguyên là 2 và 3, tên cột dịch sang phải 2 cột từ B thành D, công thức mới là =D2+D3."
     ],
-    "answer": "Ngón tay.",
+    "answer": "Số hàng giữ nguyên là 2 và 3, tên cột dịch sang phải 2 cột từ B thành D, công thức mới là =D2+D3.",
     "image_base64": null
   },
   {
-    "question": "Máy tính và công nghệ thông tin đã tác động làm thay đổi lĩnh vực Y tế của xã hội loài người như thế nào?",
+    "question": "Khối lượng thông tin số trên Internet hiện nay có đặc điểm gì nổi bật?",
     "options": [
-      "Giải quyết quá tải trong khám chữa bệnh.",
-      "Tăng cường quốc phòng, an toàn xã hội.",
-      "Giúp phương tiện giao thông được lưu thông",
-      "Tạo ra nhiều sản phẩm số phục vụ giải trí"
+      "Rất ít ỏi và hầu như không tăng thêm qua các năm.",
+      "Chỉ được lưu trữ duy nhất trong một ổ đĩa cứng cá nhân.",
+      "Bị giới hạn ở mức vài trăm trang văn bản đơn giản.",
+      "Vô cùng khổng lồ, được tạo ra và lưu trữ bởi hàng tỉ tổ chức và cá nhân trên toàn cầu."
     ],
-    "answer": "Giải quyết quá tải trong khám chữa bệnh.",
+    "answer": "Vô cùng khổng lồ, được tạo ra và lưu trữ bởi hàng tỉ tổ chức và cá nhân trên toàn cầu.",
     "image_base64": null
   },
   {
-    "question": "Trong lĩnh vực Y tế, ví dụ nào sau đây thể hiện rõ sự thay đổi lớn lao nhờ ứng dụng thiết bị số hiện đại?",
+    "question": "Phát biểu nào sau đây phản ánh đúng đặc điểm về mức độ tin cậy của thông tin trong môi trường số?",
     "options": [
-      "Thiết bị đeo thông minh (đồng hồ thông minh) theo dõi sức khỏe thường xuyên, tự động cảnh báo bất thường đến cơ sở y tế.",
-      "Việc kê đơn thuốc bằng bút máy và sổ giấy truyền thống.",
-      "Việc lưu trữ hồ sơ bệnh án hoàn toàn bằng tủ tài liệu giấy.",
-      "Việc đo nhịp tim bằng cách bắt mạch thủ công."
+      "Thông tin số có độ tin cậy rất khác nhau, bao gồm cả nguồn chính thống lẫn tin đồn, thông tin sai lệch.",
+      "Mọi bài viết được nhiều người chia sẻ trên mạng xã hội đều luôn chính xác 100%.",
+      "Thông tin số không bao giờ bị chỉnh sửa sai lệch so với bản gốc.",
+      "Tất cả các trang web đều được kiểm duyệt nội dung nghiêm ngặt trước khi đăng tải."
     ],
-    "answer": "Thiết bị đeo thông minh (đồng hồ thông minh) theo dõi sức khỏe thường xuyên, tự động cảnh báo bất thường đến cơ sở y tế.",
+    "answer": "Thông tin số có độ tin cậy rất khác nhau, bao gồm cả nguồn chính thống lẫn tin đồn, thông tin sai lệch.",
     "image_base64": null
   },
   {
-    "question": "Ứng dụng nào sau đây thể hiện sự đóng góp của công nghệ máy tính trong lĩnh vực An toàn xã hội?",
+    "question": "Vì sao thông tin số có thể được khai thác và biến đổi linh hoạt trong học tập và công việc?",
     "options": [
-      "Hệ thống camera giám sát công cộng giúp phát hiện vi phạm pháp luật và giữ gìn trật tự.",
-      "Việc ghi chép sổ nhật ký an ninh phường/xã bằng tay.",
-      "Sử dụng loa phát thanh cầm tay ở ngã tư.",
-      "Việc lực lượng chức năng đi tuần tra không sử dụng thiết bị liên lạc."
+      "Vì thông tin số có sẵn các công cụ tìm kiếm, chuyển đổi định dạng, truyền tải và xử lí rất hiệu quả.",
+      "Vì thông tin số chỉ tồn tại dưới dạng âm thanh nên không cần đọc.",
+      "Vì người dùng không thể sao chép hay chỉnh sửa thông tin số.",
+      "Vì thông tin số không phụ thuộc vào bất kì phần mềm hay thiết bị nào."
     ],
-    "answer": "Hệ thống camera giám sát công cộng giúp phát hiện vi phạm pháp luật và giữ gìn trật tự.",
+    "answer": "Vì thông tin số có sẵn các công cụ tìm kiếm, chuyển đổi định dạng, truyền tải và xử lí rất hiệu quả.",
     "image_base64": null
   },
   {
-    "question": "Thông tin số là gì?",
+    "question": "Trong môi trường số, tính bản quyền của thông tin được hiểu như thế nào?",
     "options": [
-      "Thông tin được in trực tiếp trên giấy báo.",
-      "Các tín hiệu hình ảnh tự nhiên chưa qua xử lý.",
-      "Thông tin truyền miệng giữa con người với con người.",
-      "Thông tin được mã hóa thành dãy bit để chuyển vào các thiết bị kỹ thuật số và lan truyền trên môi trường số."
+      "Mọi sản phẩm số đưa lên mạng đều thuộc quyền sở hữu chung, ai cũng có thể nhận là của mình.",
+      "Nhiều tài nguyên số (sách điện tử, nhạc, phim, phần mềm) được pháp luật bảo hộ quyền tác giả, cần xin phép hoặc tuân thủ điều khoản khi sử dụng.",
+      "Chỉ những tài liệu in trên giấy mới có bản quyền, còn tệp kĩ thuật số thì không.",
+      "Việc sao chép và bán lại phần mềm của người khác luôn được khuyến khích."
     ],
-    "answer": "Thông tin được mã hóa thành dãy bit để chuyển vào các thiết bị kỹ thuật số và lan truyền trên môi trường số.",
+    "answer": "Nhiều tài nguyên số (sách điện tử, nhạc, phim, phần mềm) được pháp luật bảo hộ quyền tác giả, cần xin phép hoặc tuân thủ điều khoản khi sử dụng.",
     "image_base64": null
   },
   {
-    "question": "Phát biểu nào sau đây ĐÚNG về đặc điểm của thông tin số?",
+    "question": "Trước khi quyết định chọn trường THPT phù hợp với năng lực và nguyện vọng, việc tìm kiếm thông tin tuyển sinh mang lại lợi ích gì?",
     "options": [
-      "Thông tin số rất khó sao chép nhưng cực kỳ dễ xóa bỏ hoàn toàn.",
-      "Mọi thông tin số trên Internet đều có độ tin cậy tuyệt đối 100%.",
-      "Thông tin số chỉ được lưu trữ bởi các cơ quan nhà nước, cá nhân không thể lưu trữ.",
-      "Thông tin số dễ dàng nhân bản và lan truyền nhưng khó bị xóa bỏ hoàn toàn."
+      "Khiến học sinh hoang mang vì có quá nhiều thông tin không liên quan.",
+      "Không ảnh hưởng gì đến việc đăng kí nguyện vọng của học sinh.",
+      "Giúp nắm rõ chỉ tiêu, điểm chuẩn các năm trước và tổ hợp môn xét tuyển để đưa ra lựa chọn chính xác.",
+      "Chỉ dùng để tham khảo cho vui mà không cần áp dụng."
     ],
-    "answer": "Thông tin số dễ dàng nhân bản và lan truyền nhưng khó bị xóa bỏ hoàn toàn.",
+    "answer": "Giúp nắm rõ chỉ tiêu, điểm chuẩn các năm trước và tổ hợp môn xét tuyển để đưa ra lựa chọn chính xác.",
     "image_base64": null
   }
 ]
