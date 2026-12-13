@@ -53,62 +53,100 @@ def init_local_files():
 init_local_files()
 
 # ====== Đồng bộ file JSON trắc nghiệm và Word tự luận từ GitHub ======
+def parse_essays_from_docx(docx_bytes):
+    """Đọc danh sách câu hỏi tự luận từ nội dung file .docx."""
+    doc = Document(BytesIO(docx_bytes))
+    essays = []
+    current_question = None
+
+    # Các dòng tiêu đề/phân mục thường gặp cần bỏ qua nếu đứng riêng lẻ
+    skip_exact = {"ĐỀ ÔN TẬP", "I.", "II.", "PHẦN TỰ LUẬN", "TỰ LUẬN"}
+
+    for p in doc.paragraphs:
+        text = re.sub(r"\s+", " ", p.text).strip()
+        if not text:
+            continue
+
+        upper_text = text.upper()
+        if upper_text in skip_exact or upper_text.startswith("ĐỀ ÔN TẬP"):
+            continue
+
+        # Nhận diện dòng mở đầu một câu hỏi / bài tự luận: "Câu 1:", "Câu 1.", "Bài 1:"...
+        match = re.match(r"^(Câu\s*\d+|Bài\s*\d+)\s*[:.]?\s*(.*)$", text, flags=re.IGNORECASE)
+        if match:
+            if current_question:
+                essays.append({"question": current_question.strip()})
+            q_body = match.group(2).strip()
+            current_question = q_body if q_body else text
+        elif current_question is not None:
+            # Nối tiếp các dòng giải thích / mô tả thuộc cùng câu hỏi hiện tại
+            current_question += " " + text
+
+    if current_question:
+        essays.append({"question": current_question.strip()})
+
+    return essays
+
+
+# ====== Đồng bộ file JSON trắc nghiệm và Word tự luận từ GitHub ======
 def sync_files_from_github():
-    """Tự động tải questions.json và file tự luận .docx từ GitHub repository OnTin8"""
+    """Tự động tải questions.json và file tự luận .docx từ GitHub repository OnTin8."""
     try:
         response = requests.get(GITHUB_REPO_API, timeout=10)
-        if response.status_code == 200:
-            files = response.json()
-            
-            # 1. Đồng bộ file questions.json nếu có trên repo
-            json_file = next((f for f in files if f['name'] == QUIZ_FILE), None)
-            if json_file and 'download_url' in json_file:
-                json_resp = requests.get(json_file['download_url'])
-                if json_resp.status_code == 200:
-                    with open(QUIZ_FILE, "wb") as f:
-                        f.write(json_resp.content)
-            
-            # 2. Đồng bộ file tự luận .docx nếu có trên repo
-            docx_file = next((f for f in files if f['name'].endswith('.docx')), None)
-            if docx_file and 'download_url' in docx_file:
-                doc_resp = requests.get(docx_file['download_url'])
-                if doc_resp.status_code == 200:
-                    doc = Document(BytesIO(doc_resp.content))
-                    essays = []
-                    for p in doc.paragraphs:
-                        text = p.text.strip()
-                        if text and not text.startswith("ĐỀ ÔN TẬP") and not text.startswith("I.") and not text.startswith("II."):
-                            if re.match(r"^(Câu\s*\d+|Bài\s*\d+)", text, flags=re.IGNORECASE):
-                                e_text = re.sub(r"^(Câu\s*\d+|Bài\s*\d+)[:.]?\s*", "", text).strip()
-                                essays.append({"question": e_text if e_text else text})
-                            elif essays:
-                                essays[-1]["question"] += " " + text
-                    
-                    if not essays:
-                        essays = [
-                            {"question": "Câu hỏi tự luận 1 (Cập nhật từ file Word)."},
-                            {"question": "Câu hỏi tự luận 2 (Cập nhật từ file Word)."}
-                        ]
+        if response.status_code != 200:
+            st.sidebar.warning(f"⚠️ Không thể lấy danh sách file từ GitHub (Mã lỗi: {response.status_code}).")
+            return False
+
+        files = response.json()
+        synced_anything = False
+
+        # 1. Đồng bộ file questions.json nếu có trên repo
+        json_file = next((f for f in files if f.get("name") == QUIZ_FILE), None)
+        if json_file and json_file.get("download_url"):
+            json_resp = requests.get(json_file["download_url"], timeout=10)
+            if json_resp.status_code == 200:
+                with open(QUIZ_FILE, "wb") as f:
+                    f.write(json_resp.content)
+                synced_anything = True
+
+        # 2. Đồng bộ file tự luận .docx nếu có trên repo
+        docx_file = next((f for f in files if f.get("name", "").lower().endswith(".docx")), None)
+        if docx_file and docx_file.get("download_url"):
+            doc_resp = requests.get(docx_file["download_url"], timeout=10)
+            if doc_resp.status_code == 200:
+                essays = parse_essays_from_docx(doc_resp.content)
+                if essays:
                     with open(ESSAY_FILE, "w", encoding="utf-8") as f:
-                        json.dump(essays[:2], f, ensure_ascii=False, indent=4)
-            return True
+                        json.dump(essays, f, ensure_ascii=False, indent=4)
+                    synced_anything = True
+                else:
+                    st.sidebar.warning("⚠️ Đã tải file .docx từ GitHub nhưng không nhận diện được câu hỏi tự luận nào.")
+
+        return synced_anything
     except Exception as e:
         st.sidebar.warning(f"⚠️ Không thể đồng bộ tự động từ GitHub: {e}")
-    return False
+        return False
+
 
 def load_quiz_data():
     quiz, essays = [], []
+
     if os.path.exists(QUIZ_FILE):
         with open(QUIZ_FILE, "r", encoding="utf-8") as f:
             quiz = json.load(f)
+
     if os.path.exists(ESSAY_FILE):
         with open(ESSAY_FILE, "r", encoding="utf-8") as f:
-            essays = json.load(f)
-    else:
+            loaded_essays = json.load(f)
+            if isinstance(loaded_essays, list) and loaded_essays:
+                essays = loaded_essays
+
+    if not essays:
         essays = [
             {"question": "Câu hỏi tự luận 1 (Cập nhật nội dung)."},
             {"question": "Câu hỏi tự luận 2 (Cập nhật nội dung)."}
         ]
+
     return quiz, essays
 
 # ====== Tích hợp Supabase ======
